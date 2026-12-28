@@ -1,39 +1,58 @@
-# Kusse Sukuta Bersha
+# Kusse Sukuta Bersha, PhD
 
-Computational scientist and software engineer based in Iceland, with a background spanning physics, physical chemistry, numerical modelling, experimental scientific data analysis, computer vision, and Python software development.
+**Independent researcher and computational scientist | Iceland**
 
-I hold a PhD from the University of Iceland and an Erasmus Mundus MSc in Computer Science. My work combines research discipline with practical software engineering: building reproducible computational workflows, analysing complex data, validating models, and developing reliable Python systems with testing, CI, and documentation.
+I work across computational science, quantitative data analysis and software engineering. My research uses physical models, numerical optimisation and controlled simulation to investigate what measurements can reveal about physical systems, how reliable simplified models are, and how uncertainty affects scientific inference.
 
-## Current focus
+I earned a PhD in Chemistry at the University of Iceland (2021). My academic background also includes an Erasmus Mundus master's degree in Color in Informatics and Media Technology (2010) and a B.Ed. in Physics with a minor in Mathematics (2006).
 
-- Scientific Python and numerical modelling
-- Physics-informed simulation and model validation
-- Experimental and imaging data analysis
-- Reproducible computational research workflows
-- Reliable Python software, testing, and automation
-- Applied AI and research-informed software systems
+## Research
 
-## Selected public work
+- Physics-informed modelling and numerical simulation
+- Inverse problems, model validation and uncertainty-aware inference
+- Computational microscopy and scientific data analysis
+- Reproducible scientific software and research workflows
+
+### Selected research outputs
+
+| Output | Record |
+| --- | --- |
+| 2017 peer-reviewed journal article: Nanocluster structure deduced from AC-STEM images coupled to theoretical modelling (first author, published as K. Sukuta) | [DOI](https://doi.org/10.17586/2220-8054-2017-8-6-723-731) |
+| 2021 preprint: From AC-STEM Image to 3D Structure: A Systematic Analysis of Au55 nanocluster (published as Kusse S. Bersha; not peer reviewed) | [arXiv](https://arxiv.org/abs/2105.04270) |
+| 2021 doctoral dissertation, University of Iceland | [Repository](https://hdl.handle.net/20.500.11815/2661) |
+| Current independent research and public manuscripts | [Research portfolio](https://www.drkusse.com/research/) |
+
+## Selected public software
+
+### Talnaspor
+
+An open-source application for exploring Statistics Iceland data in Icelandic or English. It retrieves figures through the PX-Web API, exposes source selections, and asks for clarification or declines to answer when a result cannot be verified.
+
+[Source code](https://github.com/ksbk/talnaspor) · [Project documentation](https://github.com/ksbk/talnaspor#readme)
 
 ### Knowledge-Based Minesweeper AI
 
-A tested Python reasoning system built around symbolic inference, structured reasoning traces, interface-independent design, and browser interfaces.
+A Python reasoning system using symbolic inference, structured reasoning traces, interface-independent design, tests and browser interfaces.
 
-- Repository: https://github.com/ksbk/knowledge-based-minesweeper-ai
-- Demo: https://ksbk.github.io/knowledge-based-minesweeper-ai/
+[Source code](https://github.com/ksbk/knowledge-based-minesweeper-ai) · [Demo](https://ksbk.github.io/knowledge-based-minesweeper-ai/)
 
-### Scientific research and portfolio
+### Scientific software and modelling
 
-My academic work includes computational reconstruction of three-dimensional nanocluster structures from aberration-corrected STEM data using image analysis, physical interaction models, and numerical optimisation.
+Selected case studies describe modelling, simulation, analysis, validation and implementation, including the scope and limitations of the evidence.
 
-- Portfolio: https://www.drkusse.com
-- Research profile and publications: https://www.drkusse.com/research/
+[Explore my work](https://www.drkusse.com/) · [Research](https://www.drkusse.com/research/)
 
 ## Technical interests
 
-Python · NumPy · SciPy · pandas · Matplotlib · Numerical modelling · Optimisation · Experimental data analysis · Computer vision · Image analysis · Automated testing · Git · CI/CD · Reproducible workflows
+Scientific Python, NumPy, SciPy, pandas, numerical modelling and optimisation, statistical data analysis, computer vision, AI reasoning, Python web applications, automated testing, Git and reproducible workflows.
 
-## Links
+## Professional links
 
-- Portfolio: https://www.drkusse.com
-- LinkedIn: https://www.linkedin.com/in/kusse-sukuta-bersha-828125149/
+- [Personal website](https://www.drkusse.com/)
+- [Academic CV](https://www.drkusse.com/cv/)
+- [ORCID: 0009-0003-8963-7613](https://orcid.org/0009-0003-8963-7613)
+- [Google Scholar](https://scholar.google.com/citations?user=ThMkUt0AAAAJ)
+- [LinkedIn](https://www.linkedin.com/in/kusse-sukuta-bersha-828125149/)
+- [Research and technical collaboration](https://www.drkusse.com/contact/)
+
+I welcome discussion of research collaboration, scientific software, quantitative analysis and evidence-oriented technical projects.
