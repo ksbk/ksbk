@@ -20,6 +20,7 @@ I earned a PhD in Chemistry at the University of Iceland (2021). My academic bac
 | 2017 peer-reviewed journal article: Nanocluster structure deduced from AC-STEM images coupled to theoretical modelling (first author, published as K. Sukuta) | [DOI](https://doi.org/10.17586/2220-8054-2017-8-6-723-731) |
 | 2021 preprint: From AC-STEM Image to 3D Structure: A Systematic Analysis of Au55 nanocluster (published as Kusse S. Bersha; not peer reviewed) | [arXiv](https://arxiv.org/abs/2105.04270) |
 | 2021 doctoral dissertation, University of Iceland | [Repository](https://hdl.handle.net/20.500.11815/2661) |
+| 2026 open preprint: Interaction-order decomposition and thermal persistence of nonlinear contributions in HAADF-STEM image formation (not peer reviewed) | [Preprint DOI](https://doi.org/10.5281/zenodo.25660903) · [Data and code DOI](https://doi.org/10.5281/zenodo.25660901) |
 | Current independent research and public manuscripts | [Research portfolio](https://www.drkusse.com/research/) |
 
 ## Selected public software
