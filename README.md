@@ -1,6 +1,6 @@
 # Kusse Sukuta Bersha, PhD
 
-**Independent researcher and computational scientist | Iceland**
+**Scientist · Software Engineer · Technology Entrepreneur | Iceland**
 
 I work across computational science, quantitative data analysis and software engineering. My research uses physical models, numerical optimisation and controlled simulation to investigate what measurements can reveal about physical systems, how reliable simplified models are, and how uncertainty affects scientific inference.
 
@@ -23,7 +23,7 @@ I earned a PhD in Chemistry at the University of Iceland (2021). My academic bac
 | 2026 open preprint: Interaction-order decomposition and thermal persistence of nonlinear contributions in HAADF-STEM image formation (not peer reviewed) | [Preprint DOI](https://doi.org/10.5281/zenodo.25660903) · [Data and code DOI](https://doi.org/10.5281/zenodo.25660901) |
 | Current independent research and public manuscripts | [Research portfolio](https://www.drkusse.com/research/) |
 
-## Selected public software
+## Selected software
 
 ### Talnaspor
 
@@ -31,11 +31,11 @@ An open-source application for exploring Statistics Iceland data in Icelandic or
 
 [Source code](https://github.com/ksbk/talnaspor) · [Project documentation](https://github.com/ksbk/talnaspor#readme)
 
-### Knowledge-Based Minesweeper AI
+### Kottarra
 
-A Python reasoning system using symbolic inference, structured reasoning traces, interface-independent design, tests and browser interfaces.
+An offline-first web app for running a small shop from a distance. Sales are saved on the phone and sent when the connection returns, and the database enforces who can see and change each record. It is a working app that has not yet been used in a live shop, and its source code is private.
 
-[Source code](https://github.com/ksbk/knowledge-based-minesweeper-ai) · [Demo](https://ksbk.github.io/knowledge-based-minesweeper-ai/)
+[Project page with screens](https://www.drkusse.com/projects/kottarra/)
 
 ### Scientific software and modelling
 
